@@ -1,0 +1,78 @@
+================================================================================
+ENGLISH QUESTIONS (50 câu)
+================================================================================
+1. What is (are) Glaucoma ?
+2. What causes Glaucoma ?
+3. What are the symptoms of Glaucoma ?
+4. What are the treatments for Glaucoma ?
+5. Who is at risk for Glaucoma? ?
+6. How to prevent Glaucoma ?
+7. what research (or clinical trials) is being done for Glaucoma ?
+8. What is (are) High Blood Pressure ?
+9. What causes High Blood Pressure ?
+10. Who is at risk for High Blood Pressure? ?
+11. How to prevent High Blood Pressure ?
+12. What are the symptoms of High Blood Pressure ?
+13. How to diagnose High Blood Pressure ?
+14. What are the treatments for High Blood Pressure ?
+15. What is (are) Paget's Disease of Bone ?
+16. What are the symptoms of Paget's Disease of Bone ?
+17. How to diagnose Paget's Disease of Bone ?
+18. What are the treatments for Paget's Disease of Bone ?
+19. What are the complications of Paget's Disease of Bone ?
+20. What is (are) Urinary Tract Infections ?
+21. What causes Urinary Tract Infections ?
+22. What are the symptoms of Urinary Tract Infections ?
+23. How to prevent Urinary Tract Infections ?
+24. Who is at risk for Urinary Tract Infections? ?
+25. What are the treatments for Urinary Tract Infections ?
+26. What is (are) Alcohol Use and Older Adults ?
+27. What are the symptoms of Alcohol Use and Older Adults ?
+28. What are the treatments for Alcohol Use and Older Adults ?
+29. Where to find support for people with Alcohol Use and Older Adults ?
+30. What is (are) Osteoarthritis ?
+31. What causes Osteoarthritis ?
+32. What are the symptoms of Osteoarthritis ?
+33. What are the treatments for Osteoarthritis ?
+34. How many people are affected by Osteoarthritis ?
+35. How to diagnose Osteoarthritis ?
+36. What is (are) Problems with Taste ?
+37. What causes Problems with Taste ?
+38. What are the symptoms of Problems with Taste ?
+39. What are the treatments for Problems with Taste ?
+40. what research (or clinical trials) is being done for Problems with Taste ?
+41. How many people are affected by Problems with Taste ?
+42. How to prevent Problems with Taste ?
+43. How to diagnose Problems with Taste ?
+44. What is (are) Anxiety Disorders ?
+45. What are the symptoms of Anxiety Disorders ?
+46. How to diagnose Anxiety Disorders ?
+47. what research (or clinical trials) is being done for Anxiety Disorders ?
+48. How many people are affected by Anxiety Disorders ?
+49. Who is at risk for Anxiety Disorders? ?
+50. What are the treatments for Anxiety Disorders ?
+
+================================================================================
+VIETNAMESE QUESTIONS (50 câu) - CÓ ĐỦ TIẾNG VIỆT
+================================================================================
+Ghi chú: 50 câu tiếng Việt từ dataset hungnm/vietnamese-medical-qa đang được 
+tải từ Hugging Face. File mẫu này có các câu hỏi y tế thực tế từ người dùng 
+hỏi bác sĩ trên các nền tảng y tế Việt Nam.
+
+BẠN CÓ THỂ:
+1. Copy bất kỳ câu hỏi English ở trên và dán vào terminal khi chạy python src/main.py
+2. Hoặc hỏi những câu y tế tiếng Việt của riêng bạn
+
+VÍ DỤ CÂUOI Y TẾ TIẾNG VIỆT:
+- Bệnh tiểu đường là gì?
+- Làm sao phòng ngừa bệnh tim?
+- Lợi cầu máu là bệnh gì?
+- Cao huyết áp nên ăn gì?
+- Viêm amidan có nguy hiểm không?
+- Đau đầu thường xuyên cần làm sao?
+- Cơ thể hay mệt mỏi là vì sao?
+- Mất ngủ mạn tính điều trị thế nào?
+
+================================================================================
+ HỆ THỐNG ĐÃ SẴN SÀNG!
+================================================================================
